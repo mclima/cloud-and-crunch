@@ -109,7 +109,7 @@ const products = [
   },
   {
     name: 'Bolo de Cenoura e Nozes',
-    description: 'Um bolo muito bom de cenoura e nozes, coberto com buttercream de chocolate.',
+    description: 'Um bolo fofo e húmido de cenoura, com nozes crocantes em cada fatia, envolto num cremoso buttercream de chocolate. A combinação perfeita entre o doce caseiro da cenoura e a intensidade do chocolate. Tamanho: 26cm.',
     image: '/images/bolo-cenoura-nozes.webp',
     category: 'Sobremesas',
   },
