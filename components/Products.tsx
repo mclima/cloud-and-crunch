@@ -107,6 +107,12 @@ const products = [
     image: '/images/bolo-cenoura.webp',
     category: 'Sobremesas',
   },
+  {
+    name: 'Bolo de Cenoura e Nozes',
+    description: 'Um bolo muito bom de cenoura e nozes, coberto com buttercream de chocolate.',
+    image: '/images/bolo-cenoura-nozes.webp',
+    category: 'Sobremesas',
+  },
    {
     name: 'Bolo Mocca',
     description: 'Um bolo rico e aromático com sabor intenso a café e chocolate. Camadas macias e húmidas que derretem na boca, perfeito para os amantes de café.',

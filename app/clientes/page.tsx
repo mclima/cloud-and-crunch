@@ -63,7 +63,7 @@ const products = [
     format: 'Bolo',
     capacity: '26x6,4cm',
     minQuantity: '1',
-    price: '45.00',
+    price: '40.00',
     image: '/images/strawberry-cheescake.webp',
   },
   {
@@ -158,6 +158,14 @@ const products = [
     minQuantity: '1',
     price: '23.00',
     image: '/images/bolo-cenoura.webp',
+  },
+  {
+    name: 'Bolo de Cenoura e Nozes',
+    format: 'Bolo',
+    capacity: '26cm',
+    minQuantity: '1',
+    price: '40.00',
+    image: '/images/bolo-cenoura-nozes-1.webp',
   },
   {
     name: 'Queques Maçã + Passas',
@@ -320,6 +328,7 @@ export default function PrecosPage() {
               alt="Cloud & Crunch"
               width={72}
               height={72}
+              style={{ width: 'auto', height: 'auto' }}
               priority
             />
             <span className="font-serif text-2xl text-[#3d2d22]">
@@ -392,6 +401,7 @@ export default function PrecosPage() {
               alt="Cloud & Crunch"
               width={96}
               height={96}
+              style={{ width: 'auto', height: 'auto' }}
               priority
             />
             <span className="font-serif text-3xl text-[#3d2d22]">
@@ -431,7 +441,7 @@ export default function PrecosPage() {
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     priority={index < 3}
                     {...(product.image === '/images/em-breve.webp' ? { loading: 'eager' as const } : {})}
-                    className={product.image === '/images/bolo-mocca-20.webp' ? 'object-cover [object-position:center] md:[object-position:center_-150px]' : product.image === '/images/bolo-mocca-8.webp' ? 'object-cover object-[center_63%]' : 'object-cover'}
+                    className={product.image === '/images/bolo-mocca-20.webp' ? 'object-cover [object-position:center] md:[object-position:center_-150px]' : product.image === '/images/bolo-mocca-8.webp' ? 'object-cover object-[center_63%]' : product.image === '/images/bolo-cenoura-nozes-1.webp' ? 'object-cover object-[center_75%]' : 'object-cover'}
                   />
                 </div>
                 <div className="p-6">
