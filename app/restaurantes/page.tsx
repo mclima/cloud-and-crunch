@@ -3,6 +3,10 @@
 import { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
 import Script from 'next/script';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+gsap.registerPlugin(ScrollTrigger);
 
 const products = [
   {
@@ -291,6 +295,31 @@ export default function PrecosPage() {
     return () => element.removeEventListener('scroll', handleScroll);
   }, [isAuthenticated]);
 
+  useEffect(() => {
+    if (!isAuthenticated) return;
+
+    const ctx = gsap.context(() => {
+      gsap.utils.toArray<HTMLElement>('.products-grid').forEach((grid) => {
+        gsap.from(grid.querySelectorAll('.product-card'), {
+          scrollTrigger: {
+            trigger: grid,
+            start: 'top 80%',
+          },
+          y: 50,
+          opacity: 0,
+          duration: 0.8,
+          stagger: 0.2,
+          ease: 'power3.out',
+          clearProps: 'transform',
+        });
+      });
+    });
+
+    ScrollTrigger.refresh();
+
+    return () => ctx.revert();
+  }, [isAuthenticated]);
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (password === CORRECT_PASSWORD) {
@@ -427,13 +456,13 @@ export default function PrecosPage() {
           <h2 className="text-3xl font-bold text-[#3d2d22] mb-8 border-b-4 border-[#8b5a2b] inline-block pb-2">
             Produtos
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="products-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {products.map((product, index) => (
               <div
                 key={index}
-                className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300 border border-stone-200"
+                className="product-card group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl hover:scale-[1.02] transition-[scale,box-shadow] duration-300 border border-stone-200"
               >
-                <div className="relative h-56 bg-[#efe2d5]">
+                <div className="relative h-56 bg-[#efe2d5] overflow-hidden">
                   <Image
                     src={product.image}
                     alt={product.name}
@@ -441,7 +470,7 @@ export default function PrecosPage() {
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     priority={index < 3}
                     {...(product.image === '/images/em-breve.webp' ? { loading: 'eager' as const } : {})}
-                    className={product.image === '/images/bolo-mocca-20.webp' ? 'object-cover [object-position:center] md:[object-position:center_-150px]' : product.image === '/images/bolo-mocca-8.webp' ? 'object-cover object-[center_63%]' : product.image === '/images/bolo-cenoura-nozes-1.webp' ? 'object-cover object-[center_75%]' : 'object-cover'}
+                    className={'transition-transform duration-500 group-hover:scale-110 ' + (product.image === '/images/bolo-mocca-20.webp' ? 'object-cover [object-position:center] md:[object-position:center_-150px]' : product.image === '/images/bolo-mocca-8.webp' ? 'object-cover object-[center_63%]' : product.image === '/images/bolo-cenoura-nozes-1.webp' ? 'object-cover object-[center_75%]' : 'object-cover')}
                   />
                 </div>
                 <div className="p-6">
