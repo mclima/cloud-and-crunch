@@ -84,8 +84,8 @@ const products = [
     format: 'Quadrado',
     capacity: '5,25x5cm',
     minQuantity: '24',
-    price: '1.90',
-    priceNote: 'Total: €45.60 (24 unidades)',
+    price: '2.00',
+    priceNote: 'Total: €48.00 (24 unidades)',
     image: '/images/brownies-5x5.webp',
   },
   {
