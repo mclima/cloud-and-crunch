@@ -160,7 +160,7 @@ const products = [
     format: 'Bolo',
     capacity: '28cm',
     minQuantity: '1',
-    price: '23.00',
+    price: '21.00',
     image: '/images/bolo-cenoura.webp',
   },
   {
