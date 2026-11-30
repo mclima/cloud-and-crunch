@@ -75,8 +75,8 @@ const products = [
     format: 'Quadrado',
     capacity: '5,5x5,5cm',
     minQuantity: '16',
-    price: '2.90',
-    priceNote: 'Total: €46.40 (16 unidades)',
+    price: '2.50',
+    priceNote: 'Total: €40.00 (16 unidades)',
     image: '/images/brownie-strawberry-ice-cream-molho-chocolate.webp',
   },
   {
@@ -84,8 +84,8 @@ const products = [
     format: 'Quadrado',
     capacity: '5,25x5cm',
     minQuantity: '24',
-    price: '2.80',
-    priceNote: 'Total: €67.20 (24 unidades)',
+    price: '1.90',
+    priceNote: 'Total: €45.60 (24 unidades)',
     image: '/images/brownies-5x5.webp',
   },
   {
