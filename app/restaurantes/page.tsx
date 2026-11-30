@@ -67,7 +67,7 @@ const products = [
     format: 'Quadrado',
     capacity: '5,5x5,5cm',
     minQuantity: '16',
-    price: '1.45',
+    price: '1.40',
     priceNote: 'Total: €23.20 (16 unidades)',
     image: '/images/brownie-strawberry-ice-cream-molho-chocolate.webp',
   },

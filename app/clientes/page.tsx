@@ -67,7 +67,7 @@ const products = [
     format: 'Bolo',
     capacity: '26x6,4cm',
     minQuantity: '1',
-    price: '40.00',
+    price: '39.00',
     image: '/images/strawberry-cheescake.webp',
   },
   {
@@ -168,7 +168,7 @@ const products = [
     format: 'Bolo',
     capacity: '26cm',
     minQuantity: '1',
-    price: '40.00',
+    price: '39.00',
     image: '/images/bolo-cenoura-nozes-1.webp',
   },
   {
