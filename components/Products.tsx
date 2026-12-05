@@ -73,7 +73,7 @@ const products = [
  
   // {
   //   name: 'Bolo Chocolate Simples',
-  //   description: 'Um bolo de chocolate simples e delicioso, com textura macia e sabor autêntico. Tamanho: 24cm.',
+  //   description: 'Um bolo de chocolate simples e delicioso, com textura macia e sabor autêntico.',
   //   image: '/images/bolo-chocolate-simples.webp',
   //   category: 'Sobremesas',
   // },
@@ -85,19 +85,19 @@ const products = [
   },
   {
     name: 'Quiche Individual',
-    description: 'Quiches artesanais individuais com cogumelos, espinafres, cenoura e corgete. Perfeitas para eventos, lanches ou refeições ligeiras. Tamanho: 12cm.',
+    description: 'Quiches artesanais individuais com cogumelos, espinafres, cenoura e corgete. Perfeitas para eventos, lanches ou refeições ligeiras.',
     image: '/images/quiche-individual.webp',
     category: 'Bonus',
   },
   {
     name: 'Pão Artesanal',
-    description: 'Pão artesanal feito com massa mãe, de fermentação lenta e sabor autêntico. Tamanho: 23cm.',
+    description: 'Pão artesanal feito com massa mãe, de fermentação lenta e sabor autêntico.',
     image: '/images/pao-rustico.webp',
     category: 'Bonus',
   },
   {
     name: 'Bolo Mousse de Morango',
-    description: 'Um bolo irresistível com base de brownie e coberto com uma mousse cremosa de morango. A combinação perfeita de chocolate intenso e frescura de morango. Tamanho: 20x20cm.',
+    description: 'Um bolo irresistível com base de brownie e coberto com uma mousse cremosa de morango. A combinação perfeita de chocolate intenso e frescura de morango.',
     image: '/images/bolo-mousse-morango.webp',
     category: 'Sobremesas',
   },
@@ -109,7 +109,7 @@ const products = [
   },
   {
     name: 'Bolo de Cenoura e Nozes',
-    description: 'Um bolo fofo e húmido de cenoura, com nozes crocantes em cada fatia, envolto num cremoso buttercream de chocolate. A combinação perfeita entre o doce caseiro da cenoura e a intensidade do chocolate. Tamanho: 26cm.',
+    description: 'Um bolo fofo e húmido de cenoura, com nozes crocantes em cada fatia, envolto num cremoso buttercream de chocolate. A combinação perfeita entre o doce caseiro da cenoura e a intensidade do chocolate.',
     image: '/images/bolo-cenoura-nozes.webp',
     category: 'Sobremesas',
   },

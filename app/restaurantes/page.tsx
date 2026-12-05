@@ -177,7 +177,7 @@ const products = [
     capacity: '26cm',
     minQuantity: '1',
     price: '29.00',
-    image: '/images/bolo-cenoura-nozes-1.webp',
+    image: '/images/bolo-cenoura-nozes.webp',
   },
   {
     name: 'Queques Maçã + Passas',
