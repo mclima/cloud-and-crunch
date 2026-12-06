@@ -14,7 +14,7 @@ const products = [
     format: 'Tacinha',
     capacity: '230ml',
     minQuantity: 'Não Aplicável',
-    price: '3.75',
+    price: '4.00',
     image: '/images/delicia-gelada.webp',
   },
   {
