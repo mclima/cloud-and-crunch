@@ -108,7 +108,7 @@ const products = [
     category: 'Sobremesas',
   },
   {
-    name: 'Bolo de Cenoura e Nozes',
+    name: 'Bolo Rústico de Cenoura e Nozes',
     description: 'Um bolo fofo e húmido de cenoura, com nozes crocantes em cada fatia, envolto num cremoso buttercream de chocolate. A combinação perfeita entre o doce caseiro da cenoura e a intensidade do chocolate.',
     image: '/images/bolo-cenoura-nozes.webp',
     category: 'Sobremesas',

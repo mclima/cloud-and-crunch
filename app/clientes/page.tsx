@@ -164,7 +164,7 @@ const products = [
     image: '/images/bolo-cenoura.webp',
   },
   {
-    name: 'Bolo de Cenoura e Nozes',
+    name: 'Bolo Rústico de Cenoura e Nozes',
     format: 'Bolo',
     capacity: '26cm',
     minQuantity: '1',
