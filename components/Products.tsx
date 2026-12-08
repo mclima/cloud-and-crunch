@@ -114,7 +114,7 @@ const products = [
     category: 'Sobremesas',
   },
   {
-    name: 'Torta Sanjonanense',
+    name: 'Torta Sanjoanense',
     description: 'Um bolo esponja leve e arejado, recheado com um rico creme pasteleiro e coberto com um brilhante ganache de chocolate. Supremamente decadente, satisfatório e delicioso, derrete na boca.',
     image: '/images/torta-sanjonanense.webp',
     category: 'Sobremesas',
