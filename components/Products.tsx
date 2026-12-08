@@ -113,6 +113,12 @@ const products = [
     image: '/images/bolo-cenoura-nozes.webp',
     category: 'Sobremesas',
   },
+  {
+    name: 'Torta Sanjonanense',
+    description: 'Um bolo esponja leve e arejado, recheado com um rico creme pasteleiro e coberto com um brilhante ganache de chocolate. Supremamente decadente, satisfatório e delicioso, derrete na boca.',
+    image: '/images/torta-sanjonanense.webp',
+    category: 'Sobremesas',
+  },
    {
     name: 'Bolo Mocca',
     description: 'Um bolo rico e aromático com sabor intenso a café e chocolate. Camadas macias e húmidas que derretem na boca, perfeito para os amantes de café.',
