@@ -46,6 +46,12 @@ const products = [
     category: 'Sobremesas',
   },
   {
+    name: 'Mousse de Chocolate',
+    description: 'Uma mousse rica e aveludada feita com chocolate de qualidade premium. Textura leve e cremosa que derrete na boca, perfeita para os verdadeiros amantes de chocolate.',
+    image: '/images/chocolate-mousse.webp',
+    category: 'Sobremesas',
+  },
+  {
     name: 'Salame de Chocolate',
     description: 'Um clássico português irresistível, feito com chocolate rico e bolachas crocantes. Perfeito para partilhar ou saborear sozinho.',
     image: '/images/salame-chocolate-1.webp',

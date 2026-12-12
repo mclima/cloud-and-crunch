@@ -63,6 +63,15 @@ const products = [
     image: '/images/natas-do-ceu-1.webp',
   },
   {
+    name: 'Mousse de Chocolate',
+    format: 'Tacinha',
+    capacity: '230ml',
+    minQuantity: '7',
+    price: '1.75',
+    priceNote: 'Total: €12.25 (7 unidades)',
+    image: '/images/chocolate-mousse.webp',
+  },
+  {
     name: 'Brownies',
     format: 'Quadrado',
     capacity: '5,5x5,5cm',
@@ -180,15 +189,6 @@ const products = [
     image: '/images/bolo-cenoura-nozes.webp',
   },
   {
-    name: 'Queques Maçã + Passas',
-    format: 'Queque',
-    capacity: '',
-    minQuantity: '12',
-    price: '0.80',
-    priceNote: 'Total: €9.60 (12 unidades)',
-    image: '/images/apple-raisin-queques.webp',
-  },
-  {
     name: 'Salame de Chocolate',
     format: 'Rolo',
     capacity: '22 Fatias',
@@ -196,6 +196,15 @@ const products = [
     price: '0.70',
     priceNote: 'Total: €15.40 (22 fatias)',
     image: '/images/salame-chocolate-1.webp',
+  },
+  {
+    name: 'Queques Maçã + Passas',
+    format: 'Queque',
+    capacity: '',
+    minQuantity: '12',
+    price: '0.80',
+    priceNote: 'Total: €9.60 (12 unidades)',
+    image: '/images/apple-raisin-queques.webp',
   },
   // {
   //   name: 'Bolo Sária',
