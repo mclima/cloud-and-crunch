@@ -52,6 +52,18 @@ const products = [
     category: 'Sobremesas',
   },
   {
+    name: 'Aletria',
+    description: 'Uma sobremesa tradicional portuguesa de aletria cremosa, delicadamente aromatizada com limão e canela. Textura suave e sabor caseiro que derrete na boca.',
+    image: '/images/aletria.webp',
+    category: 'Sobremesas',
+  },
+  {
+    name: 'Arroz Doce',
+    description: 'Um arroz doce cremoso e tradicional, delicadamente aromatizado com limão e canela. Textura suave e sabor caseiro que reconforta a cada colherada.',
+    image: '/images/arroz-doce.webp',
+    category: 'Sobremesas',
+  },
+  {
     name: 'Salame de Chocolate',
     description: 'Um clássico português irresistível, feito com chocolate rico e bolachas crocantes. Perfeito para partilhar ou saborear sozinho.',
     image: '/images/salame-chocolate-1.webp',
