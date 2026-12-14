@@ -16,21 +16,15 @@ const products = [
     category: 'Sobremesas',
   },
   {
-    name: 'Cheesecake de Morango Individual',
-    description: 'Uma mousse leve e cremosa com sabor intenso a morango. Textura aveludada que proporciona uma experiência doce e refrescante.',
-    image: '/images/mousse-morango.webp',
-    category: 'Sobremesas',
-  },
-  {
-    name: 'Mousse de Maracujá com ou sem sementes',
-    description: 'Uma mousse leve e refrescante com o sabor tropical do maracujá e sementes crocantes. Textura aveludada que proporciona uma experiência única e irresistível.',
-    image: '/images/mousse-maracuja.webp',
-    category: 'Sobremesas',
-  },
-   {
     name: 'Mousse de Manga',
     description: 'Uma mousse leve e refrescante feita com mangas maduras e suculentas. Textura aveludada que proporciona uma experiência tropical irresistível.',
     image: '/images/mousse-manga-taca-cheia.webp',
+    category: 'Sobremesas',
+  },
+  {
+    name: 'Natas do Céu',
+    description: 'Uma sobremesa tradicional portuguesa com camadas de natas cremosas e bolacha maria. Textura suave e sabor delicado que derrete na boca.',
+    image: '/images/natas-do-ceu-1.webp',
     category: 'Sobremesas',
   },
   {
@@ -40,9 +34,15 @@ const products = [
     category: 'Sobremesas',
   },
   {
-    name: 'Natas do Céu',
-    description: 'Uma sobremesa tradicional portuguesa com camadas de natas cremosas e bolacha maria. Textura suave e sabor delicado que derrete na boca.',
-    image: '/images/natas-do-ceu-1.webp',
+    name: 'Mousse de Maracujá com ou sem sementes',
+    description: 'Uma mousse leve e refrescante com o sabor tropical do maracujá e sementes crocantes. Textura aveludada que proporciona uma experiência única e irresistível.',
+    image: '/images/mousse-maracuja.webp',
+    category: 'Sobremesas',
+  },
+  {
+    name: 'Cheesecake de Morango Individual',
+    description: 'Uma mousse leve e cremosa com sabor intenso a morango. Textura aveludada que proporciona uma experiência doce e refrescante.',
+    image: '/images/mousse-morango.webp',
     category: 'Sobremesas',
   },
   {
@@ -64,13 +64,6 @@ const products = [
     category: 'Sobremesas',
   },
   {
-    name: 'Salame de Chocolate',
-    description: 'Um clássico português irresistível, feito com chocolate rico e bolachas crocantes. Perfeito para partilhar ou saborear sozinho.',
-    image: '/images/salame-chocolate-1.webp',
-    category: 'Sobremesas',
-  },
- 
-  {
     name: 'Brownie com Gelado de Morango e Molho de Chocolate',
     description: 'Um brownie rico e decadente servido com gelado caseiro cremoso de morango e coberto com molho de chocolate aveludado. Uma combinação irresistível de texturas e sabores.',
     image: '/images/brownie-strawberry-ice-cream-molho-chocolate.webp',
@@ -82,36 +75,11 @@ const products = [
     image: '/images/gelado-tangerina.webp',
     category: 'Sobremesas',
   },
-   {
+  {
     name: 'Cheesecake de Morango',
     description: 'Um cheesecake cremoso com uma camada generosa de morangos frescos. Uma sobremesa clássica feita com ingredientes de qualidade premium.',
     image: '/images/strawberry-cheescake.webp',
     category: 'Sobremesas',
-  },
- 
-  // {
-  //   name: 'Bolo Chocolate Simples',
-  //   description: 'Um bolo de chocolate simples e delicioso, com textura macia e sabor autêntico.',
-  //   image: '/images/bolo-chocolate-simples.webp',
-  //   category: 'Sobremesas',
-  // },
-  {
-    name: 'Quiche de Espinafres',
-    description: 'Uma quiche artesanal com espinafres frescos e queijo cremoso. Perfeita para um lanche saboroso ou refeição ligeira. Podemos adicionar bacon, presunto, etc. a um custo adicional.',
-    image: '/images/quiche-espinafres.webp',
-    category: 'Bonus',
-  },
-  {
-    name: 'Quiche Individual',
-    description: 'Quiches artesanais individuais com cogumelos, espinafres, cenoura e corgete. Perfeitas para eventos, lanches ou refeições ligeiras.',
-    image: '/images/quiche-individual.webp',
-    category: 'Bonus',
-  },
-  {
-    name: 'Pão Artesanal',
-    description: 'Pão artesanal feito com massa mãe, de fermentação lenta e sabor autêntico.',
-    image: '/images/pao-rustico.webp',
-    category: 'Bonus',
   },
   {
     name: 'Bolo Mousse de Morango',
@@ -119,6 +87,18 @@ const products = [
     image: '/images/bolo-mousse-morango.webp',
     category: 'Sobremesas',
   },
+  {
+    name: 'Bolo Mocca',
+    description: 'Um bolo rico e aromático com sabor intenso a café e chocolate. Camadas macias e húmidas que derretem na boca, perfeito para os amantes de café.',
+    image: '/images/bolo-mocca-24.webp',
+    category: 'Sobremesas',
+  },
+  // {
+  //   name: 'Bolo Chocolate Simples',
+  //   description: 'Um bolo de chocolate simples e delicioso, com textura macia e sabor autêntico.',
+  //   image: '/images/bolo-chocolate-simples.webp',
+  //   category: 'Sobremesas',
+  // },
   {
     name: 'Bolo de Cenoura',
     description: 'Um bolo húmido e aromático feito com cenouras frescas. Textura macia e sabor equilibrado que agrada a todos os paladares.',
@@ -137,12 +117,6 @@ const products = [
     image: '/images/torta-sanjonanense.webp',
     category: 'Sobremesas',
   },
-   {
-    name: 'Bolo Mocca',
-    description: 'Um bolo rico e aromático com sabor intenso a café e chocolate. Camadas macias e húmidas que derretem na boca, perfeito para os amantes de café.',
-    image: '/images/bolo-mocca-24.webp',
-    category: 'Sobremesas',
-  },
   {
     name: 'Bolo Sária',
     description: 'Um bolo delicioso e cremoso de chocolate branco com recheio de fruta e chantilly. Textura suave e sabor irresistível que derrete na boca.',
@@ -153,6 +127,12 @@ const products = [
     name: 'Bolo de Chocolate',
     description: 'Um bolo de chocolate intenso coberto com ganache de chocolate rico e aveludado. Uma experiência irresistível para os verdadeiros amantes de chocolate.',
     image: '/images/bolo-chocolate-preto.webp',
+    category: 'Sobremesas',
+  },
+  {
+    name: 'Salame de Chocolate',
+    description: 'Um clássico português irresistível, feito com chocolate rico e bolachas crocantes. Perfeito para partilhar ou saborear sozinho.',
+    image: '/images/salame-chocolate-1.webp',
     category: 'Sobremesas',
   },
   // {
@@ -166,8 +146,25 @@ const products = [
     description: 'Queques artesanais macios e aromáticos, repletos de maçã fresca e passas suculentas. Ideais para acompanhar um café ou chá.',
     image: '/images/apple-raisin-queques.webp',
     category: 'Sobremesas',
-  }
-  
+  },
+  {
+    name: 'Quiche de Espinafres',
+    description: 'Uma quiche artesanal com espinafres frescos e queijo cremoso. Perfeita para um lanche saboroso ou refeição ligeira. Podemos adicionar bacon, presunto, etc. a um custo adicional.',
+    image: '/images/quiche-espinafres.webp',
+    category: 'Bonus',
+  },
+  {
+    name: 'Quiche Individual',
+    description: 'Quiches artesanais individuais com cogumelos, espinafres, cenoura e corgete. Perfeitas para eventos, lanches ou refeições ligeiras.',
+    image: '/images/quiche-individual.webp',
+    category: 'Bonus',
+  },
+  {
+    name: 'Pão Artesanal',
+    description: 'Pão artesanal feito com massa mãe, de fermentação lenta e sabor autêntico.',
+    image: '/images/pao-rustico.webp',
+    category: 'Bonus',
+  },
 ]
 
 export default function Products() {

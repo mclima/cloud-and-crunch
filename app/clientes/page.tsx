@@ -27,6 +27,15 @@ const products = [
     image: '/images/mousse-manga-taca-cheia.webp',
   },
   {
+    name: 'Natas do Céu',
+    format: 'Tacinha',
+    capacity: '230ml',
+    minQuantity: '10',
+    price: '3.50',
+    priceNote: 'Total: €35.00 (10 unidades)',
+    image: '/images/natas-do-ceu-1.webp',
+  },
+  {
     name: 'Delícia de Bolacha',
     format: 'Tacinha',
     capacity: '230ml',
@@ -52,15 +61,6 @@ const products = [
     price: '4.00',
     priceNote: 'Total: €56.00 (14 unidades)',
     image: '/images/mousse-morango.webp',
-  },
-  {
-    name: 'Natas do Céu',
-    format: 'Tacinha',
-    capacity: '230ml',
-    minQuantity: '10',
-    price: '3.50',
-    priceNote: 'Total: €35.00 (10 unidades)',
-    image: '/images/natas-do-ceu-1.webp',
   },
   {
     name: 'Mousse de Chocolate',
