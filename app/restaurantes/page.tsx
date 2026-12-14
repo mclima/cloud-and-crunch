@@ -161,26 +161,10 @@ const products = [
   {
     name: 'Bolo Mocca',
     format: 'Bolo',
-    capacity: '16cm',
+    capacity: '16cm / 24cm / 28cm',
     minQuantity: '1',
-    price: '8.00',
-    image: '/images/bolo-mocca-8.webp',
-  },
-  {
-    name: 'Bolo Mocca',
-    format: 'Bolo',
-    capacity: '24cm',
-    minQuantity: '1',
-    price: '16.00',
-    image: '/images/bolo-mocca-16.webp',
-  },
-  {
-    name: 'Bolo Mocca',
-    format: 'Bolo',
-    capacity: '28cm',
-    minQuantity: '1',
-    price: '20.00',
-    image: '/images/bolo-mocca-20.webp',
+    price: '8.00 / 16.00 / 20.00',
+    image: '/images/bolo-mocca-24.webp',
   },
   // {
   //   name: 'Bolo Chocolate Simples',
@@ -201,9 +185,9 @@ const products = [
   {
     name: 'Bolo de Outono',
     format: 'Bolo',
-    capacity: '26cm',
+    capacity: '24cm / 26cm',
     minQuantity: '1',
-    price: '29.00',
+    price: '25.00 / 29.00',
     image: '/images/bolo-cenoura-nozes.webp',
   },
   {
@@ -523,10 +507,10 @@ export default function PrecosPage() {
                     </div>
                   </div>
                   <div className="pt-4 border-t border-stone-200">
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-baseline justify-between">
                       <span className="text-stone-600 font-medium">Preço:</span>
-                      <span className="text-3xl font-bold text-[#8b5a2b]">
-                        €{product.price}
+                      <span className="text-2xl font-bold text-[#8b5a2b]">
+                        {product.price.split('/').map((p) => `€${p.trim()}`).join(' / ')}
                       </span>
                     </div>
                     {product.priceNote && (
@@ -584,9 +568,9 @@ export default function PrecosPage() {
                     </div>
                   </div>
                   <div className="pt-4 border-t border-stone-200">
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-baseline justify-between">
                       <span className="text-stone-600 font-medium">Preço:</span>
-                      <span className="text-3xl font-bold text-[#8b5a2b]">
+                      <span className="text-2xl font-bold text-[#8b5a2b]">
                         €{item.price}
                       </span>
                     </div>
