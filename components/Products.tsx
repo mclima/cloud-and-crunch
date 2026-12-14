@@ -107,7 +107,7 @@ const products = [
   },
   {
     name: 'Bolo de Outono',
-    description: 'Um bolo fofo e húmido de cenoura, com nozes crocantes em cada fatia, envolto num cremoso creme de chocolate. A combinação perfeita entre o doce caseiro da cenoura e a intensidade do chocolate.',
+    description: 'Um bolo fofo e húmido de cenoura e nozes, envolto num cremoso creme de chocolate. A combinação perfeita entre o doce caseiro da cenoura e a intensidade do chocolate.',
     image: '/images/bolo-cenoura-nozes.webp',
     category: 'Sobremesas',
   },
