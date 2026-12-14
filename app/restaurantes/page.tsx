@@ -188,7 +188,7 @@ const products = [
     capacity: '24cm / 26cm',
     minQuantity: '1',
     price: '25.00 / 29.00',
-    image: '/images/bolo-cenoura-nozes.webp',
+    image: '/images/bolo-cenoura-nozes-card.webp',
   },
   {
     name: 'Salame de Chocolate',
