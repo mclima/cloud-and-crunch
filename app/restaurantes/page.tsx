@@ -187,7 +187,7 @@ const products = [
     format: 'Bolo',
     capacity: '24cm / 26cm',
     minQuantity: '1',
-    price: '25.00 / 29.00',
+    price: '26.00 / 29.00',
     image: '/images/bolo-cenoura-nozes-card.webp',
   },
   {
